@@ -1,0 +1,1 @@
+Footer on the About page says "Copywrite 2025" — should be "Copyright 2026". Noticed on staging build 4.12.0, Firefox 133, Windows 11. Low priority.
